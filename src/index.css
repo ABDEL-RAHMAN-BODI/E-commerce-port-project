@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+.floating-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  transform: translateY(0);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.floating-box:hover {
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
