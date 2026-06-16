@@ -5,7 +5,7 @@ export default function ProductsCard({product}) {
   <div className="floating-box rounded-lg p-4 bg-white flex flex-col justify-between"> 
 
                 <div className="w-full aspect-square overflow-hidden rounded-md mb-3 flex items-center justify-center bg-gray-50">
-                  <img src={product.image} className="max-w-full max-h-full object-contain"/>
+                  <img src={product.image} alt={product.name} className="max-w-full max-h-full object-contain"/>
                     
                 </div>
                 <h2 className="text-lg font-bold text-black">{product.name}</h2>

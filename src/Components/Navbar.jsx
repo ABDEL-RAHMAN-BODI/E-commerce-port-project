@@ -10,7 +10,7 @@ export default function Navbar() {
     <div className="space-x-4 mx-auto">
     
       <Link to="/" className="nav-link hover:text-gray-300">Home</Link>
-      <Link to="/Checkout" className="nav-link hover:text-gray-300 mr-4">Cart</Link>
+      <Link to="/checkout" className="nav-link hover:text-gray-300 mr-4">Cart</Link>
     
   </div>
   <div className="">
