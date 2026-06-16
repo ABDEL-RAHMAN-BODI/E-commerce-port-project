@@ -5,6 +5,7 @@ import Checkout from './Pages/Checkout';
 import Navbar from './Components/Navbar';
 import ProductsCard from './Components/ProductsCard';
 
+
 export default function App() {
   return <>
 <div className="flex flex-col min-h-screen">
@@ -14,7 +15,7 @@ export default function App() {
   
   <main className="flex-grow pt-24">
 <Routes>
-   <Route path="/product/:id" element={<ProductsCard />} />
+   <Route path="/products/:id" element={<ProductsCard />} />
    <Route path="/" element={<Home />} />
    <Route path="/auth" element={<Authentication />} />
    <Route path="/checkout" element={<Checkout />} />
