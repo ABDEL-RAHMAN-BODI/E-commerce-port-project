@@ -1,6 +1,4 @@
-import React from 'react'
 import getProducts from '../Data/Products';
-import { Link } from 'react-router-dom';
 import ProductsCard from '../Components/ProductsCard';
 
 
@@ -15,7 +13,7 @@ const products = getProducts();
   return <>
  <div>
         <div>
-          <h1 className="text-center font-bold text-3xl mt-30">Welcome to Tech Hub</h1>
+          <h1 className="text-center font-bold text-3xl">Welcome to Tech Hub</h1>
           <p className="text-xl text-center mt-1">Discover the latest in technology at Tech Hub!</p>
         </div>
         <div className="container mx-auto py-8 px-4">
